@@ -47,9 +47,19 @@ h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight: 400;}
 /* Тут описаны переменные частого использования */
 body{
     --primary: #003366;
+    --primary-light: #024e99;
+    --gray: #6c757d;
+    --gray-light: #545b62;
     --red: rgb(248, 78, 78);
+    --white: #fff;
+    --white-dark: #eee;
+    --black: #000;
+    --black-light: #333;
 
-    --main-shadow: 4px 4px 8px 0px rgba(34, 60, 80, 0.2);
+    --bigger-shadow: 4px 4px 8px 0px rgba(34, 60, 80, 0.2);
+    --main-shadow: 0 2px 4px rgba(0,0,0,0.1);
+
+    --hover-translateY: translateY(-2px);
 }
 
 .app-layout{

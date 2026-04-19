@@ -1,0 +1,158 @@
+.searchPage {
+  padding: 20px 0;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.pageTitle {
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--black-light);
+  font-size: 28px;
+}
+
+.searchForm {
+  background-color: var(--white-dark);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: var(--main-shadow);
+  margin-bottom: 30px;
+}
+
+.formGroup {
+  margin-bottom: 20px;
+}
+
+.formGroup label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  color: var(--black-light);
+}
+
+.formGroup input {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid var(--white-dark);
+  border-radius: 4px;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.formGroup input:focus {
+  outline: none;
+  border-color: var(--primary);
+  box-shadow: 0 0 0 2px rgba(0, 51, 102, 0.25);
+}
+
+.formRow {
+  display: flex;
+  gap: 20px;
+}
+
+.formRow .formGroup {
+  flex: 1;
+}
+
+.searchButton {
+  width: 100%;
+  padding: 12px;
+  background-color: var(--primary);
+  color: var(--white);
+  border: none;
+  border-radius: 4px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.searchButton:hover {
+  background-color: var(--primary-light);
+}
+
+.searchingMessage {
+  text-align: center;
+  padding: 20px;
+  font-size: 18px;
+  color: var(--gray);
+}
+
+.resultsSection {
+  margin-top: 30px;
+}
+
+.resultsTitle {
+  margin-bottom: 20px;
+  color: var(--black-light);
+  font-size: 22px;
+}
+
+.resultsList {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.resultCard {
+  padding: 20px;
+  border: 1px solid var(--white-dark);
+  border-radius: 5px;
+  background-color: var(--white);
+  box-shadow: var(--main-shadow);
+}
+
+.resultHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 15px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--white-dark);
+}
+
+.resultName {
+  margin: 0;
+  color: var(--black-light);
+  font-size: 18px;
+}
+
+.resultDate {
+  color: var(--primary);
+  font-weight: bold;
+  text-align: right;
+}
+
+.resultDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.resultTime,
+.resultLocation,
+.resultOrganizer {
+  color: var(--gray);
+}
+
+.resultTime {
+  font-weight: bold;
+}
+
+.noResults {
+  text-align: center;
+  padding: 40px 0;
+  color: var(--gray);
+  font-style: italic;
+  font-size: 18px;
+}
+
+@media (max-width: 768px) {
+  .formRow {
+    flex-direction: column;
+    gap: 0;
+  }
+  
+  .searchForm {
+    padding: 20px;
+  }
+}

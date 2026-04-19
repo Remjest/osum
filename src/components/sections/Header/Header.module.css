@@ -31,7 +31,7 @@
   height: 100%;
   display: flex;
   align-items: center;
-  color: #cce0ff;
+  color: var(--white-dark);
   text-decoration: none;
   padding: 14px 10px;
   transition: background 0.3s;
@@ -46,9 +46,4 @@
 
 .navLink.active {
   border-bottom: 3px solid white;
-}
-
-.userMenu {
-  font-size: 0.9rem;
-  cursor: pointer;
 }

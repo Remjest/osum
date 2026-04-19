@@ -1,0 +1,41 @@
+.addEventPage {
+  padding: 20px 0;
+}
+
+.pageTitle {
+  margin-top: 0;
+  margin-bottom: 30px;
+  color: var(--black-light);
+  font-size: 24px;
+}
+
+.loadingMessage,
+.errorMessage,
+.successMessage {
+  padding: 15px;
+  margin-bottom: 20px;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.loadingMessage {
+  background-color: var(--white-dark);
+  color: var(--black-light);
+}
+
+.errorMessage {
+  background-color: var(--white-dark);
+  color: var(--red);
+}
+
+.successMessage {
+  background-color: var(--white-dark);
+  color: var(--black-light);
+}
+
+.formContainer {
+  background-color: var(--white);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: var(--main-shadow);
+}

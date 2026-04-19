@@ -1,0 +1,97 @@
+.equipmentPage {
+  padding: 20px 0;
+}
+
+.pageTitle {
+  margin-top: 0;
+  margin-bottom: 30px;
+  color: var(--black-light);
+  font-size: 24px;
+}
+
+.loadingMessage {
+  padding: 15px;
+  margin-bottom: 20px;
+  background-color: var(--white-dark);
+  color: var(--black-light);
+  border-radius: 4px;
+  text-align: center;
+}
+
+.equipmentList {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.equipmentCard {
+  background-color: var(--white);
+  border-radius: 8px;
+  box-shadow: var(--main-shadow);
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.personInfo {
+  flex: 1;
+}
+
+.personName {
+  margin: 0 0 10px 0;
+  color: var(--black-light);
+  font-size: 20px;
+}
+
+.personPosition {
+  font-size: 16px;
+  color: var(--primary);
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.personDepartment {
+  font-size: 14px;
+  color: var(--gray);
+}
+
+.contactInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding-top: 15px;
+  border-top: 1px solid var(--white-dark);
+}
+
+.contactItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.contactItem strong {
+  color: var(--black-light);
+  margin-right: 10px;
+}
+
+.contactItem span {
+  color: var(--gray);
+  text-align: right;
+}
+
+@media (max-width: 768px) {
+  .equipmentCard {
+    padding: 20px;
+  }
+  
+  .contactItem {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+  
+  .contactItem span {
+    text-align: left;
+  }
+}

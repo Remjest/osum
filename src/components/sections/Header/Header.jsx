@@ -1,8 +1,12 @@
-import { NavLink } from 'react-router-dom';
+import { NavLink, useLocation } from 'react-router-dom';
+import Cookies from 'js-cookie';
 import styles from './Header.module.css';
 import classNames from 'classnames';
 
 const Header = () => {
+  const location = useLocation();
+  const token = Cookies.get('access_token');
+  const isAuthenticated = !!token;
 
   const points = [
     { path: "/", name: "Главная" },
@@ -10,8 +14,15 @@ const Header = () => {
     { path: "/schedule", name: "Расписание" },
     { path: "/search", name: "Поиск" },
     { path: "/contacts", name: "Контакты" },
-    { path: "/api-tester", name: "API" },
   ]
+
+  // Функция для формирования ссылки на страницу авторизации с запоминанием текущего пути
+  const getLoginPath = () => {
+    return {
+      pathname: "/login",
+      state: { from: location.pathname }
+    };
+  };
 
   return (
     <header className={styles.appHeader}>
@@ -29,10 +40,21 @@ const Header = () => {
             </NavLink>
           ))}
         </nav>
-
-        <div className={styles.userMenu}>
-          <span>Администрирование</span>
-        </div>
+        
+        {/* {!isAuthenticated && (
+          <NavLink
+            to={getLoginPath()}
+            className={({ isActive }) => classNames(styles.navLink, { [styles.active]: isActive })}
+          >
+            Войти
+          </NavLink>
+        )} */}
+        <NavLink
+          to="/admin"
+          className={({ isActive }) => classNames(styles.navLink, { [styles.active]: isActive })}
+        >
+          Администрирование
+        </NavLink>
       </div>
     </header>
   );

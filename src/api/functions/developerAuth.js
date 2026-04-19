@@ -16,8 +16,9 @@ const Auth = async (email, password) => {
     throw new Error(errorMessage);
   }
 
-  const result = await response.json();
-  return result;
+  const token = await response.json();
+  // Возвращаем токен
+  return token;
 };
 
 export default Auth;

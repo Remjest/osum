@@ -1,0 +1,44 @@
+.rulesPage {
+  padding: 20px 0;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.pageTitle {
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--black-light);
+  font-size: 28px;
+}
+
+.content {
+  background-color: var(--white-dark);
+  padding: 30px;
+  border-radius: 8px;
+  box-shadow: var(--main-shadow);
+}
+
+.content p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+  color: var(--gray-light);
+}
+
+.rulesList {
+  margin: 20px 0 30px 20px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: var(--gray-light);
+}
+
+.rulesList li {
+  margin-bottom: 10px;
+}
+
+.content h2 {
+  margin-top: 30px;
+  margin-bottom: 15px;
+  color: var(--black-light);
+  font-size: 22px;
+}

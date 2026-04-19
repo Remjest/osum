@@ -1,0 +1,210 @@
+.schedulePage {
+  padding: 20px 0;
+}
+
+.pageTitle {
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--black-light);
+  font-size: 28px;
+}
+
+.weeksContainer {
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.weekSection {
+  background-color: var(--white-dark);
+  border-radius: 8px;
+  box-shadow: var(--main-shadow);
+  padding: 20px;
+}
+
+.weekHeader {
+  text-align: center;
+  margin-bottom: 15px;
+  border-bottom: 1px solid var(--white-dark);
+  color: var(--black-light);
+  font-size: 22px;
+}
+
+.weekDays {
+  display: flex;
+  gap: 15px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+}
+
+.dayColumn {
+  min-width: 150px;
+  background-color: var(--white);
+  border-radius: 5px;
+  box-shadow: var(--main-shadow);
+  padding: 15px;
+}
+
+.dayHeader {
+  text-align: center;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+  border-bottom: 1px solid var(--white-dark);
+}
+
+.dayOfWeek {
+  font-weight: bold;
+  color: var(--primary-light);
+  text-transform: uppercase;
+  font-size: 14px;
+
+  margin-bottom: 5px;
+}
+
+.dayDate {
+  font-size: 24px;
+  font-weight: bold;
+  color: var(--black-light);
+}
+
+.eventsList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.eventCard {
+  padding: 10px;
+  border: 1px solid var(--white-dark);
+  border-radius: 5px;
+  background-color: var(--white);
+  cursor: pointer;
+  transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.eventCard:hover {
+  box-shadow: var(--bigger-shadow);
+  transform: var(--hover-translateY);
+}
+
+.eventTime {
+  font-weight: bold;
+  color: var(--primary);
+  font-size: 12px;
+  margin-bottom: 3px;
+}
+
+.eventName {
+  font-size: 14px;
+  margin-bottom: 3px;
+  color: var(--black-light);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.eventLocation {
+  font-size: 12px;
+  color: var(--gray);
+  font-style: italic;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.noEvents {
+  text-align: center;
+  color: var(--gray-light);
+  font-style: italic;
+  font-size: 14px;
+  padding: 20px 0;
+}
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalContent {
+  background: var(--white);
+  padding: 30px;
+  border-radius: 8px;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: var(--bigger-shadow);
+  position: relative;
+}
+
+.modalTitle {
+  margin-top: 0;
+  margin-bottom: 20px;
+  text-align: center;
+  color: var(--black-light);
+}
+
+.modalButtons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.modalButton {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.confirmButton {
+  background-color: var(--primary);
+  color: var(--white);
+}
+
+.confirmButton:hover {
+  background-color: var(--primary-light);
+}
+
+.cancelButton {
+  background-color: var(--gray);
+  color: var(--white);
+}
+
+.cancelButton:hover {
+  background-color: var(--gray-light);
+}
+
+.closeButton {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: var(--gray);
+}
+
+.closeButton:hover {
+  color: var(--black-light);
+}
+
+@media (max-width: 768px) {
+  .weekDays {
+    flex-direction: column;
+  }
+  
+  .dayColumn {
+    min-width: auto;
+  }
+}

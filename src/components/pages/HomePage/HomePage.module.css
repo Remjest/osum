@@ -1,0 +1,172 @@
+.homePage {
+  padding: 20px 0;
+}
+
+.pageTitle {
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--black-light);
+}
+
+.tabsContainer {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 20px;
+  border-bottom: 1px solid var(--white-dark);
+}
+
+.tab {
+  padding: 10px 20px;
+  cursor: pointer;
+  background-color: var(--white-dark);
+  border: 1px solid var(--white-dark);
+  border-radius: 5px 5px 0 0;
+  transform: translateY(1px);
+  transition: all 0.3s;
+}
+
+.tab.active {
+  background-color: var(--primary);
+  color: white;
+  border-color: var(--primary);
+}
+
+.tabContent {
+  min-height: 400px;
+}
+
+.daySchedule {
+  padding: 20px 0;
+}
+
+.dayHeader {
+  margin-bottom: 20px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--white-dark);
+  color: var(--black-light);
+}
+
+.eventsList {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.eventCard {
+  padding: 15px;
+  border: 1px solid var(--white-dark);
+  border-radius: 5px;
+  background-color: var(--white);
+  box-shadow: var(--main-shadow);
+  cursor: pointer;
+  transition: box-shadow 0.3s, transform 0.3s;
+}
+
+.eventCard:hover {
+  box-shadow: var(--bigger-shadow);
+  transform: var(--hover-translateY);
+}
+
+.eventTime {
+  font-weight: bold;
+  color: var(--primary);
+  margin-bottom: 5px;
+}
+
+.eventName {
+  font-size: 18px;
+  margin-bottom: 5px;
+  color: var(--black-light);
+}
+
+.eventLocation {
+  color: var(--gray);
+  font-style: italic;
+}
+
+.noEvents {
+  text-align: center;
+  color: var(--gray);
+  font-style: italic;
+  padding: 40px 0;
+}
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalContent {
+  background: var(--white);
+  padding: 30px;
+  border-radius: 8px;
+  max-width: 500px;
+  width: 90%;
+  box-shadow: var(--bigger-shadow);
+  position: relative;
+}
+
+.modalTitle {
+  margin-top: 0;
+  margin-bottom: 20px;
+  text-align: center;
+  color: var(--gray);
+}
+
+.modalButtons {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.modalButton {
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background-color 0.3s;
+}
+
+.confirmButton {
+  background-color: var(--primary);
+  color: white;
+}
+
+.confirmButton:hover {
+  background-color: var(--primary-light);
+}
+
+.cancelButton {
+  background-color: var(--gray);
+  color: white;
+}
+
+.cancelButton:hover {
+  background-color: var(--gray-light);
+}
+
+.closeButton {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: var(--gray-light);
+}
+
+.closeButton:hover {
+  color: var(--gray);
+}

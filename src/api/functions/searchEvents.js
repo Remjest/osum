@@ -1,7 +1,7 @@
 import { API } from "../endpoints";
 
 const searchEvents = async (token, body) => {
-    const response = await fetch(API.onDay, {
+    const response = await fetch(API.search, {
         method: 'POST',
         headers: {
             'Content-Type': 'application/json',

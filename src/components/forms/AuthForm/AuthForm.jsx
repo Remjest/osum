@@ -1,4 +1,5 @@
 import { useState } from 'react';
+import { useNavigate, useLocation } from 'react-router-dom';
 import Cookies from 'js-cookie';
 import Auth from '../../../api/functions/developerAuth';
 import styles from './AuthForm.module.css'
@@ -9,6 +10,11 @@ const AuthForm = ({ onLoginSuccess }) => {
     const [password, setPassword] = useState('');
     const [loading, setLoading] = useState(false);
     const [error, setError] = useState(null);
+    const navigate = useNavigate();
+    const location = useLocation();
+    
+    // Получаем путь для перенаправления из state.location или используем главную страницу по умолчанию
+    const redirectTo = location.state?.from || '/';
 
     const handleSubmit = async (e) => {
         e.preventDefault();
@@ -24,7 +30,13 @@ const AuthForm = ({ onLoginSuccess }) => {
                 // sameSite: 'Strict' — защита от CSRF
                 Cookies.set('access_token', token, { expires: 7, sameSite: 'Strict' });
                 
-                onLoginSuccess();
+                // Если передана функция onLoginSuccess, вызываем её с путем для перенаправления
+                if (onLoginSuccess) {
+                    onLoginSuccess(redirectTo);
+                } else {
+                    // Иначе перенаправляем на сохранённый путь или главную страницу
+                    navigate(redirectTo, { replace: true });
+                }
             } else {
                 throw new Error('Токен не получен от сервера');
             }

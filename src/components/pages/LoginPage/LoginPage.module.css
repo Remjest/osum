@@ -1,0 +1,23 @@
+.loginPage {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: calc(100vh - 120px);
+  padding: 20px;
+}
+
+.loginContainer {
+  width: 100%;
+  max-width: 400px;
+  background: var(--white);
+  border-radius: 8px;
+  box-shadow: var(--main-shadow);
+  padding: 30px;
+}
+
+.pageTitle {
+  text-align: center;
+  margin-bottom: 30px;
+  color: var(--black-light);
+  font-size: 24px;
+}
