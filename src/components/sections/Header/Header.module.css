@@ -1,0 +1,54 @@
+.appHeader {
+  background-color: var(--primary);
+  color: white;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  box-shadow: var(--main-shadow);
+  border-radius: 0 0 10px 10px;
+}
+
+.headerContainer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo {
+  font-weight: 500;
+  font-size: 1.2rem;
+  text-wrap: nowrap;
+}
+
+.mainNav {
+  display: flex;
+  height: 100%;
+  gap: 20px;
+  margin: 0 20px;
+}
+
+.navLink {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  color: #cce0ff;
+  text-decoration: none;
+  padding: 14px 10px;
+  transition: background 0.3s;
+  border-top: 3px solid transparent;
+  border-bottom: 3px solid transparent;
+}
+
+.navLink:hover, .navLink.active {
+  color: white;
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.navLink.active {
+  border-bottom: 3px solid white;
+}
+
+.userMenu {
+  font-size: 0.9rem;
+  cursor: pointer;
+}
